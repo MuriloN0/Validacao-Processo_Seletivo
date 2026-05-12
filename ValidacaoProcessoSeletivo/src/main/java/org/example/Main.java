@@ -33,7 +33,7 @@ public class Main {
         }
     }
 
-    static void atender(){
+    static boolean atender(){
         return new Random().nextInt(3)==1;
     }
 
